@@ -1,0 +1,7 @@
+interface:
+  display_name: "Storyboard Image Translation"
+  short_description: "Translate and verify storyboard images while preserving artwork"
+  default_prompt: "Use $storyboard-image-translation to translate or repair these storyboard teaching images, preserve the artwork, verify each final page, and deliver one clearly organized image folder."
+
+policy:
+  allow_implicit_invocation: true
